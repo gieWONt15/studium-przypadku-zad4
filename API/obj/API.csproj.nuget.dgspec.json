@@ -26,7 +26,17 @@
         "frameworks": {
           "net7.0": {
             "targetAlias": "net7.0",
-            "projectReferences": {}
+            "projectReferences": {
+              "/Users/pawel/Projects/Niemczyk_zad4/Projekt/Shared/Shared.csproj": {
+                "projectPath": "/Users/pawel/Projects/Niemczyk_zad4/Projekt/Shared/Shared.csproj"
+              },
+              "/Users/pawel/Projects/Niemczyk_zad4/Projekt/Sync/Sync.csproj": {
+                "projectPath": "/Users/pawel/Projects/Niemczyk_zad4/Projekt/Sync/Sync.csproj"
+              },
+              "/Users/pawel/Projects/Niemczyk_zad4/Projekt/UI/UI.csproj": {
+                "projectPath": "/Users/pawel/Projects/Niemczyk_zad4/Projekt/UI/UI.csproj"
+              }
+            }
           }
         },
         "warningProperties": {
@@ -48,6 +58,175 @@
               "version": "[6.5.0, )"
             }
           },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/7.0.317/RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/pawel/Projects/Niemczyk_zad4/Projekt/Shared/Shared.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/pawel/Projects/Niemczyk_zad4/Projekt/Shared/Shared.csproj",
+        "projectName": "Shared",
+        "projectPath": "/Users/pawel/Projects/Niemczyk_zad4/Projekt/Shared/Shared.csproj",
+        "packagesPath": "/Users/pawel/.nuget/packages/",
+        "outputPath": "/Users/pawel/Projects/Niemczyk_zad4/Projekt/Shared/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/pawel/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net7.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net7.0": {
+            "targetAlias": "net7.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net7.0": {
+          "targetAlias": "net7.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/7.0.317/RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/pawel/Projects/Niemczyk_zad4/Projekt/Sync/Sync.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/pawel/Projects/Niemczyk_zad4/Projekt/Sync/Sync.csproj",
+        "projectName": "Sync",
+        "projectPath": "/Users/pawel/Projects/Niemczyk_zad4/Projekt/Sync/Sync.csproj",
+        "packagesPath": "/Users/pawel/.nuget/packages/",
+        "outputPath": "/Users/pawel/Projects/Niemczyk_zad4/Projekt/Sync/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/pawel/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net7.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net7.0": {
+            "targetAlias": "net7.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net7.0": {
+          "targetAlias": "net7.0",
+          "dependencies": {
+            "Microsoft.Extensions.Hosting": {
+              "target": "Package",
+              "version": "[7.0.1, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/7.0.317/RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/pawel/Projects/Niemczyk_zad4/Projekt/UI/UI.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/pawel/Projects/Niemczyk_zad4/Projekt/UI/UI.csproj",
+        "projectName": "UI",
+        "projectPath": "/Users/pawel/Projects/Niemczyk_zad4/Projekt/UI/UI.csproj",
+        "packagesPath": "/Users/pawel/.nuget/packages/",
+        "outputPath": "/Users/pawel/Projects/Niemczyk_zad4/Projekt/UI/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/pawel/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net7.0"
+        ],
+        "sources": {
+          "/usr/local/share/dotnet/sdk/7.0.317/Sdks/Microsoft.NET.Sdk.Web/library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net7.0": {
+            "targetAlias": "net7.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net7.0": {
+          "targetAlias": "net7.0",
           "imports": [
             "net461",
             "net462",
