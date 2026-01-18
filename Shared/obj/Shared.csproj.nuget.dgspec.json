@@ -1,0 +1,61 @@
+{
+  "format": 1,
+  "restore": {
+    "/Users/pawel/Projects/Niemczyk_zad4/Projekt/Shared/Shared.csproj": {}
+  },
+  "projects": {
+    "/Users/pawel/Projects/Niemczyk_zad4/Projekt/Shared/Shared.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/pawel/Projects/Niemczyk_zad4/Projekt/Shared/Shared.csproj",
+        "projectName": "Shared",
+        "projectPath": "/Users/pawel/Projects/Niemczyk_zad4/Projekt/Shared/Shared.csproj",
+        "packagesPath": "/Users/pawel/.nuget/packages/",
+        "outputPath": "/Users/pawel/Projects/Niemczyk_zad4/Projekt/Shared/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/pawel/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net7.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net7.0": {
+            "targetAlias": "net7.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net7.0": {
+          "targetAlias": "net7.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/7.0.317/RuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
