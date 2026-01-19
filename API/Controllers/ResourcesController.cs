@@ -1,4 +1,6 @@
 ﻿using Microsoft.AspNetCore.Mvc;
+using Microsoft.EntityFrameworkCore;
+using ResourceManagement.API.Data;
 using ResourceManagement.Shared;
 
 namespace ResourceManagement.API.Controllers
@@ -7,25 +9,33 @@ namespace ResourceManagement.API.Controllers
     [Route("api/[controller]")]
     public class ResourcesController : ControllerBase
     {
-        // Tymczasowa lista "baza danych" w pamięci
-        private static List<Resource> _resources = new List<Resource>
-        {
-            new Resource { Id = 1, Name = "Laptop Dell", Type = "Sprzęt", Location = "Biuro", IsAvailable = true },
-            new Resource { Id = 2, Name = "Sala Konferencyjna", Type = "Sala", Location = "Piętro 1", IsAvailable = false }
-        };
+        private readonly AppDbContext _context;
 
-        [HttpGet]
-        public ActionResult<IEnumerable<Resource>> Get()
+        // Wstrzykujemy (Inject) naszą bazę danych do kontrolera
+        public ResourcesController(AppDbContext context)
         {
-            return Ok(_resources);
+            _context = context;
         }
 
-        [HttpPost]
-        public ActionResult Add(Resource newResource)
+        // GET: api/Resources
+        [HttpGet]
+        public async Task<ActionResult<IEnumerable<Resource>>> Get()
         {
-            newResource.Id = _resources.Max(r => r.Id) + 1;
+            // Pobieramy dane z prawdziwej tabeli SQL
+            return await _context.Resources.ToListAsync();
+        }
+
+        // POST: api/Resources
+        [HttpPost]
+        public async Task<ActionResult<Resource>> Add(Resource newResource)
+        {
+            // Nadpisujemy datę na serwerową
             newResource.LastUpdated = DateTime.UtcNow;
-            _resources.Add(newResource);
+
+            // Dodajemy do kontekstu i zapisujemy zmiany w bazie
+            _context.Resources.Add(newResource);
+            await _context.SaveChangesAsync();
+
             return CreatedAtAction(nameof(Get), new { id = newResource.Id }, newResource);
         }
     }
